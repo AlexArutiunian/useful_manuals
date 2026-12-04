@@ -1,0 +1,9 @@
+[Unit]
+Description=Hourly refresh of private WolfPN subscription
+[Timer]
+OnBootSec=90s
+OnUnitActiveSec=1h
+RandomizedDelaySec=30s
+Persistent=true
+[Install]
+WantedBy=timers.target

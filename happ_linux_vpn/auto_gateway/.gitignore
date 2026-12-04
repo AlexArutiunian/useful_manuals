@@ -1,0 +1,8 @@
+*.json
+*subscription-url*
+backup-*/
+*.db
+*.conf
+*.log
+*.png
+__pycache__/

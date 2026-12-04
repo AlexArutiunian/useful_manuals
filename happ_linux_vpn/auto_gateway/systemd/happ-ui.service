@@ -1,0 +1,12 @@
+[Unit]
+Description=Happ VPN with automatic connection
+After=graphical-session.target
+[Service]
+Environment=DISPLAY=:0
+Environment=QT_QPA_PLATFORM=wayland
+Environment=WAYLAND_DISPLAY=wayland-0
+ExecStart=/opt/happ/bin/Happ
+Restart=on-failure
+RestartSec=5
+[Install]
+WantedBy=default.target
